@@ -2,8 +2,7 @@ cask "slot" do
   version "1.4.5"
   sha256 "493344280f505b3815dc54955058ede41ccbdcfc43a8f9cc2f2b2f939607f06c"
 
-  url "https://github.com/xiray/slot/releases/download/v#{version}/Slot-#{version}.zip",
-      verified: "github.com/xiray/slot/"
+  url "https://github.com/xiray/slot/releases/download/v#{version}/Slot-#{version}.zip"
   name "Slot"
   desc "Lightweight macOS text expander with a floating panel of preset text slots"
   homepage "https://github.com/xiray/slot"
@@ -13,7 +12,7 @@ cask "slot" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Slot.app"
 
