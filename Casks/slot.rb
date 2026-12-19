@@ -16,6 +16,16 @@ cask "slot" do
 
   app "Slot.app"
 
+  uninstall quit: "com.ray.slot"
+
+  zap trash: [
+    "~/Library/Application Support/Slot",
+    "~/Library/Preferences/com.ray.slot.plist",
+    "~/Library/Caches/com.ray.slot",
+    "~/Library/HTTPStorages/com.ray.slot",
+    "~/Library/Saved Application State/com.ray.slot.savedState",
+  ]
+
   caveats <<~EOS
     Slot is signed with a local self-signed certificate and is not notarized.
     If macOS blocks the first launch, right-click Slot.app in Finder and choose
