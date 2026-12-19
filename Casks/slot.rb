@@ -1,0 +1,28 @@
+cask "slot" do
+  version "1.4.5"
+  sha256 "493344280f505b3815dc54955058ede41ccbdcfc43a8f9cc2f2b2f939607f06c"
+
+  url "https://github.com/xiray/slot/releases/download/v#{version}/Slot-#{version}.zip",
+      verified: "github.com/xiray/slot/"
+  name "Slot"
+  desc "Lightweight macOS text expander with a floating panel of preset text slots"
+  homepage "https://github.com/xiray/slot"
+
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
+  depends_on macos: ">= :ventura"
+
+  app "Slot.app"
+
+  caveats <<~EOS
+    Slot is signed with a local self-signed certificate and is not notarized.
+    If macOS blocks the first launch, right-click Slot.app in Finder and choose
+    Open, or allow it in System Settings → Privacy & Security.
+
+    Slot needs Accessibility permission to listen for the global shortcut and
+    paste text. Grant it in System Settings → Privacy & Security → Accessibility.
+  EOS
+end
