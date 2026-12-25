@@ -1,6 +1,6 @@
 cask "slot" do
-  version "1.7.2"
-  sha256 "3696e024a97fc3272ead2dbf2747dff04c4ed1a32fd697cff5cd6ba80fa56dc7"
+  version "1.8.0"
+  sha256 "31f49e1ecdb8eb4381f33a5a992d016ebda782d92db6e4fe2c42d33341554a4f"
 
   url "https://github.com/xiray/slot/releases/download/v#{version}/Slot-#{version}.zip"
   name "Slot"
